@@ -20,6 +20,7 @@
 * [Ban status](url)
 * [Account deletion](url)
 
+
 ### Friend list
 * [Getting friend list](url)
 * [Getting friend request list](url)
