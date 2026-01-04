@@ -6,5 +6,5 @@ Pinging the server is usually done to quickly verify if it's active and working.
 * Credentials: **Never**
 
 ***
-* [Back: Index](index)
-* [Next: Account creation](register) 
+* [Back: Index](accounts)
+* [Next: Account creation](accounts_register) 
