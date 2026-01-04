@@ -1,5 +1,7 @@
 [Home](https://github.com/ismaltion/maltion-api/wiki)
 
+***
+
 ### Accounts and home
 * [Ping](url)
 * [Account creation](url)
@@ -27,3 +29,31 @@
 * [Getting friend request list](url)
 * [Adding friends](url)
 * [Managing friend requests](url)
+* [Direct messaging](url)
+
+***
+
+### MClient
+* [MClient account migration](url)
+* [Old MClient forum API](https://turbowarp.org/1157797121?fps=60&interpolate)
+
+***
+
+### MNetwork
+* [Feed page](url)
+* [Communities page](url)
+* [Community creation](url)
+* [Community management](url)
+* [Community information](url)
+* [Community interactions](url)
+* [Thread creation](url)
+* [Thread updates](url)
+* [Thread information](url)
+* [Thread interactions](url)
+* [Post creation & management](url)
+* [Post interactions](url)
+* [Search of content](url)
+* [User profile](url)
+* [User interaction](url)
+* [User content search](url)
+* [VIP pass](url)
